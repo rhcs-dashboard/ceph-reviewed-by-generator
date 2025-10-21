@@ -12,6 +12,12 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
+For fedora, you will also have to install xclip
+
+```bash
+sudo dnf install -y xclip
+```
+
 ## Usage
 
 ```bash
